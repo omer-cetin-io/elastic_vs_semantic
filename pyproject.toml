@@ -1,7 +1,7 @@
 [project]
 name = "w4-hw"
 version = "0.1.0"
-description = "Add your description here"
+description = "Intelligent Agent for comparing Elasticsearch vs Semantic Search"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
@@ -11,4 +11,9 @@ dependencies = [
     "pypdf2>=3.0.1",
     "reportlab>=4.0.0",
     "requests>=2.32.5",
+    "sentence-transformers>=2.2.0",
+    "chromadb>=0.4.0",
+    "numpy>=1.24.0",
+    "openai>=1.0.0",
+    "torch>=2.0.0",
 ]
